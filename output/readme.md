@@ -30,6 +30,9 @@ dashboard/ -- a demo website for internal use. e.g. integration as IFRAME
 research/ 
     src/    -- python scripts
 
+terramap/
+    Optional static Terramap map builders and supporting geodata. These scripts generate self-contained HTML maps from GBIF CSV snapshots without changing the existing dashboard or research prototype. See `terramap/README.md`.
+
 # Deployment 
 tbd
 

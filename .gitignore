@@ -165,3 +165,8 @@ cython_debug/
 # Large GBIF datasets
 data/*.csv
 *.csv
+# Generated/local Terramap data and outputs
+output/terramap/data/raw/
+output/terramap/data/processed/
+output/terramap/maps/*.html
+
